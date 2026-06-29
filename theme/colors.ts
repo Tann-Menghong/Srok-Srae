@@ -1,0 +1,23 @@
+// Warm rural-Cambodia palette: rice-paddy greens, sun-baked clay, palm-sugar gold.
+export const colors = {
+  paddyGreen: "#4C8C3B",
+  paddyGreenDark: "#356228",
+  riceField: "#8FBF5E",
+  clay: "#C97B3D",
+  clayDark: "#9C5A28",
+  sugarGold: "#E8A93B",
+  sugarGoldLight: "#F4D58D",
+  skyBlue: "#7EC8E3",
+  riverBlue: "#3E7CA6",
+  woodBrown: "#6B4226",
+  woodBrownLight: "#8C6239",
+  cream: "#FBF3DD",
+  textDark: "#3A2A1A",
+  textLight: "#FBF3DD",
+  danger: "#C0392B",
+  success: "#2E7D32",
+  locked: "#9E9E9E",
+  overlay: "rgba(0,0,0,0.55)",
+  cardBg: "#FFF8E7",
+  border: "#D9C49A",
+};
